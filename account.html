@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>Account | DragonHost</title>
+  <link rel="stylesheet" href="/account.css">
+</head>
+<body>
+  <div class="glow"></div>
+  <header class="topbar">
+    <a class="brand" href="/">🐉 DRAGON<span>HOST</span></a>
+    <a class="back-link" href="/">← Back to website</a>
+  </header>
+  <main class="account-shell">
+    <section class="welcome">
+      <div class="eyebrow">DRAGONHOST CUSTOMER AREA</div>
+      <h1>Your hosting.<br><em>Your control.</em></h1>
+      <p>Manage your services and keep your projects running with DragonHost.</p>
+      <div class="features"><span>✦ VPS & game hosting</span><span>✦ Support when you need it</span><span>✦ One place for your services</span></div>
+    </section>
+    <section class="login-card">
+      <div class="card-mark">🐉</div>
+      <h2>Account access</h2>
+      <p class="muted">Sign in to your DragonHost account</p>
+      <form id="accountForm">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+        <button type="submit" id="submitBtn">Sign in <span>↗</span></button>
+        <p id="formMessage" class="message" role="status" aria-live="polite"></p>
+      </form>
+      <div class="card-footer">Need an account? <a id="supportLink" href="/">Contact support</a></div>
+      <p class="note">Customer account authentication is not connected yet. Configure the account API in the server before using this page for real customer logins.</p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> DragonHost. All rights reserved.</footer>
+  <script src="/account.js"></script>
+</body>
+</html>

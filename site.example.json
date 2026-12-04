@@ -1,0 +1,141 @@
+{
+  "brand": "DRAGONHOST",
+  "tagline": "POWER YOUR DIGITAL WORLD.",
+  "subtitle": "Premium VPS, Minecraft & Discord Bot Hosting with performance you can rely on.",
+  "discord": "https://discord.gg/wzr4dpAMXa",
+  "email": "support@dragonhost.xyz",
+  "about": "DragonHost is a hosting brand focused on reliable infrastructure, helpful support and straightforward hosting solutions. Choose a plan that fits your project and contact our team whenever you need help.",
+  "mission": "To make dependable hosting accessible for creators, communities and growing projects.",
+  "heroBadge": "PREMIUM HOSTING PROVIDER",
+  "primaryColor": "#ff7900",
+  "secondaryColor": "#ffb347",
+  "stats": [
+    {
+      "value": "99.9%",
+      "label": "Uptime target"
+    },
+    {
+      "value": "24/7",
+      "label": "Community support"
+    },
+    {
+      "value": "Fast",
+      "label": "Deployment"
+    }
+  ],
+  "vps": [
+    {
+      "name": "Starter VPS",
+      "price": "Custom",
+      "period": "/month",
+      "description": "For small projects",
+      "specs": [
+        "1 vCPU",
+        "2 GB RAM",
+        "25 GB SSD",
+        "Fair-use bandwidth"
+      ]
+    },
+    {
+      "name": "Pro VPS",
+      "price": "Custom",
+      "period": "/month",
+      "description": "For growing projects",
+      "specs": [
+        "2 vCPU",
+        "4 GB RAM",
+        "50 GB SSD",
+        "Fair-use bandwidth"
+      ]
+    },
+    {
+      "name": "Ultimate VPS",
+      "price": "Custom",
+      "period": "/month",
+      "description": "For demanding workloads",
+      "specs": [
+        "4 vCPU",
+        "8 GB RAM",
+        "100 GB SSD",
+        "Fair-use bandwidth"
+      ]
+    }
+  ],
+  "minecraft": [
+    {
+      "name": "Basic MC",
+      "price": "Custom",
+      "period": "/month",
+      "description": "For small servers",
+      "specs": [
+        "2 GB RAM",
+        "Modern CPU",
+        "NVMe storage",
+        "DDoS protection"
+      ]
+    },
+    {
+      "name": "Pro MC",
+      "price": "Custom",
+      "period": "/month",
+      "description": "For growing communities",
+      "specs": [
+        "4 GB RAM",
+        "High clock CPU",
+        "NVMe storage",
+        "DDoS protection"
+      ]
+    },
+    {
+      "name": "Ultra MC",
+      "price": "Custom",
+      "period": "/month",
+      "description": "For big servers",
+      "specs": [
+        "8 GB RAM",
+        "High clock CPU",
+        "NVMe storage",
+        "DDoS protection"
+      ]
+    }
+  ],
+  "bot": [
+    {
+      "name": "Bot Starter",
+      "price": "Custom",
+      "period": "/month",
+      "description": "For one bot",
+      "specs": [
+        "Always-on hosting",
+        "Basic resources",
+        "Community support"
+      ]
+    },
+    {
+      "name": "Bot Pro",
+      "price": "Custom",
+      "period": "/month",
+      "description": "For multiple bots",
+      "specs": [
+        "More resources",
+        "Always-on hosting",
+        "Priority support"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I order a plan?",
+      "a": "Join our Discord server and open a support ticket to discuss a plan."
+    },
+    {
+      "q": "Can I request a custom plan?",
+      "a": "Yes. Contact us on Discord with your requirements."
+    },
+    {
+      "q": "Where can I get support?",
+      "a": "Join our Discord community for support and announcements."
+    }
+  ],
+  "footer": "\u00a9 DragonHost. All rights reserved."
+}
